@@ -172,6 +172,7 @@ const Index = () => {
               <a href="mailto:info@freshmart.lk" className="hover:text-white transition-colors">Email</a>
             </div>
           </div>
+          <p className="mt-4 text-center text-xs text-gray-500">Created by Udana Ambawaththa</p>
         </div>
       </footer>
     </div>
